@@ -15,6 +15,8 @@ For live public source code examples, see my pinned repositories:
 | **Berfin Transport** | Logistics & transport operations | ASP.NET Core / Full-Stack | [Read Case Study](./berfin-transport/README.md) |
 | **Sports Prediction Hub** | Sports predictions & web platform | Next.js (`my-app`) + ASP.NET Core Web API (`Backend/API`) | [Read Case Study](./sports-prediction-hub/README.md) |
 | **VenoPOS** | Inventory & point-of-sale (desktop) | C# / WPF + SQL Server | [Read Case Study](./venopos/README.md) |
+| **sales-system** | Inventory & Accounting (desktop) | C# / WPF + SQL Server | [Read Case Study](./sales-system/README.md) |
+| **EOM** | Engineers And Offices Management (desktop) | C# / WPF + SQL Server | [Read Case Study](./EOM/README.md) |
 ---
 
 ## Code Walkthroughs & Contact
